@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="SEXUALITY MASTERCLASS 2 - เข้าใจวัยแรกรุ่น: สรีระ, ร่างกาย, จิตใจ">
 <meta property="og:description" content="Puberty: More Than a Changing Body วัยเปลี่ยน ร่างกายเปลี่ยน ใจก็เปลี่ยน โดย อ. นพ.คริษฐ์ จายะสกุล">
-<meta property="og:image" content="poster.webp">
+<meta property="og:image" content="cover.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="__LOGO__">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,24 +35,25 @@
 /* ---------- Course 2 overrides ---------- */
 :root{
   --poster:url("__POSTER__");
+  --cover:url("__COVER__");
 }
-.hero{background:#DCE9F6;min-height:0;padding:128px 0 96px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+/* hero: text-free cover, copy sits on its plain blue left side */
+.hero{background:#A9CBE3 var(--cover) center/cover no-repeat;min-height:680px;padding:128px 0 96px}
+.hero-grid{display:block}
 .hero-grid > .hero-copy{max-width:520px}
-.hero-grid > .hero-visual{max-width:none}
 .hero .en-line{margin-top:16px;color:#3E6B93;letter-spacing:0.02em}
-.poster{aspect-ratio:2000/1143;border-radius:24px;background:#C9DDF0 var(--poster) center/cover no-repeat;box-shadow:0 24px 64px rgba(18,48,106,0.18);border:4px solid #fff}
-.portrait.has-photo{border:0;background:#C9DDF0 var(--poster) 48% 67%/380% auto no-repeat}
+.price-thumb{aspect-ratio:2000/1143;border-radius:16px;background:#C9DDF0 var(--poster) center/cover no-repeat;margin-bottom:20px}
+/* instructor: cropped from the poster; the cover (same artwork without text) is laid over the band above his head to hide the poster title */
+.portrait.has-photo{position:relative;overflow:hidden;border:0;background:#A3C6DA var(--poster) 48.4% 100%/auto 127.1% no-repeat}
+.portrait.has-photo::after{content:"";position:absolute;inset:0;background:var(--cover) 48.4% 100%/auto 127.1% no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 9%,transparent 9.8%);mask-image:linear-gradient(180deg,#000 9%,transparent 9.8%)}
 .module.flag .pills span{background:var(--red-soft);color:var(--red)}
 @media (max-width:1199px){
-  .hero{padding-bottom:64px}
-  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero{min-height:0;padding-bottom:0}
   .hero-grid > .hero-copy{max-width:680px}
-  .hero-visual{max-width:720px}
+  .hero-photo{background-position:right 40%;background-size:auto 130%}
 }
 @media (max-width:820px){
-  .hero{padding:112px 0 48px}
-  .poster{border-radius:16px;border-width:2px}
+  .hero{padding:112px 0 0}
 }
 .foot-contact{font-weight:600;color:var(--ink-2)}
 </style>
@@ -111,10 +112,8 @@
         </div>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="poster" role="img" aria-label="ปกคอร์ส Puberty: More Than a Changing Body โดย อ. นพ.คริษฐ์ จายะสกุล"></div>
-    </div>
   </div>
+  <div class="hero-photo" role="img" aria-label="ภาพประกอบคอร์ส มือสวมถุงมือแพทย์ประคองเกลียว DNA"></div>
 </header>
 
 <!-- ================= PROBLEM → SOLUTION ================= -->
@@ -292,6 +291,7 @@
       <p class="body-3 soft" style="margin-top:16px;max-width:520px">คอร์สเดียวที่ช่วยให้คุณเข้าใจการเปลี่ยนแปลงทั้งกายและใจ และรู้ว่าจะคุยกับวัยรุ่นอย่างไร</p>
     </div>
     <div class="price-card reveal">
+      <div class="price-thumb" role="img" aria-label="ปกคอร์ส Puberty: More Than a Changing Body โดย อ. นพ.คริษฐ์ จายะสกุล"></div>
       <div class="caption-3 muted">SEXUALITY MASTERCLASS 2</div>
       <div class="title-2" style="margin-top:4px">เข้าใจวัยแรกรุ่น: สรีระ, ร่างกาย, จิตใจ</div>
       <div class="price"><span class="heading-2">1,499</span><span class="title-2 soft">บาท</span></div>
