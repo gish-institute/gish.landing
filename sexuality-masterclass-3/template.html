@@ -160,8 +160,11 @@ section{padding:120px 0}
 .foot-contact{font-weight:600;color:var(--ink-2)}
 
 @media (max-width:1199px){
-  .hero{min-height:0;padding-bottom:0;background:var(--wine-deep)}
-  .hero-art{display:none}
+  /* smaller screens: the photo sits behind the headline, a shade from the top keeps the text readable */
+  .hero{min-height:0;padding-bottom:0;background-color:#F8A3B5;background-position:center 30%;background-size:cover}
+  .hero-art{background:linear-gradient(180deg,rgba(76,15,39,0.72) 0%,rgba(76,15,39,0.5) 55%,rgba(76,15,39,0.2) 100%)}
+  .hero-photo{display:none}
+  .st-meta{margin-top:72px !important}
   .st-hero{max-width:640px}
   .st-meta{margin-top:0;background:var(--wine-2);backdrop-filter:none}
   .fw,.cur,.ins{grid-template-columns:1fr;gap:48px}
@@ -174,6 +177,10 @@ section{padding:120px 0}
 }
 @media (max-width:820px){
   section{padding:80px 0}
+  /* leave room under the buttons so both faces show */
+  .st-meta{margin-top:min(56vw,300px) !important}
+  .hero{background-position:center bottom 255px;background-size:max(180%,640px) auto}
+  .hero-art{background:linear-gradient(180deg,rgba(76,15,39,0.74) 0%,rgba(76,15,39,0.55) 50%,rgba(76,15,39,0) 78%)}
   .st-title .big{font-size:48px}
   .st-title .rest{font-size:26px}
   .st-meta dl{grid-template-columns:1fr 1fr}
